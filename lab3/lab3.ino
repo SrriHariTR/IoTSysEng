@@ -7,11 +7,11 @@
 // #include <PZEM004Tv30.h>
 
 // WiFi
-// const char* ssid = "Airtel_RamPonna";
-// const char* pass = "rphs2345";
+const char* ssid = "Airtel_RamPonna";
+const char* pass = "rphs2345";
 
-const char* ssid = "srri";
-const char* pass = "das12345";
+// const char* ssid = "srri";
+// const char* pass = "das12345";
 
 // MQTT
 const char* mqtt_server = "a1ukxye2b9nsqv-ats.iot.ap-south-1.amazonaws.com";
