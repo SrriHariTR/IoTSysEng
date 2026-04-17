@@ -14,8 +14,8 @@ DHT dht(DHTPIN, DHTTYPE);
 // const char* ssid = "Airtel_RamPonna";
 // const char* pass = "rphs2345";
 
-const char *ssid = "srri";
-const char *pass = "das12345";
+const char *ssid = "Galaxy M53";
+const char *pass = "mzen8015";
 
 // MQTT
 const char *mqtt_server = "a1ukxye2b9nsqv-ats.iot.ap-south-1.amazonaws.com";
@@ -105,8 +105,8 @@ kFa6wDBOabqs6BJ8HZE/l5pZxnwpggiPSbOEJ9bMf21T4Ifs77M7BK0HAz/htt9I
 -----END RSA PRIVATE KEY-----
 )EOF";
 
-String updateTopic = "$aws/things/" + String(thingName) + "/shadow/update";
-String deltaTopic = "$aws/things/" + String(thingName) + "/shadow/update/delta";
+String updateTopic = "$aws/things/" + String(thingName) + "/shadow/update"; //publish
+String deltaTopic = "$aws/things/" + String(thingName) + "/shadow/update/delta"; //subscribe
 
 void connectWiFi()
 {
